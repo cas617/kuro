@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="kuro-title">
+  <title id="kuro-title">Kuro monochrome mark</title>
+  <rect width="512" height="512" rx="112" fill="#09090B" />
+  <rect x="132" y="116" width="56" height="280" fill="#FAFAFA" />
+  <polygon points="212,256 346,116 392,116 266,248 396,396 342,396 232,268 212,268" fill="#FAFAFA" />
+  <rect x="132" y="372" width="124" height="24" fill="#FAFAFA" opacity="0.32" />
+</svg>
